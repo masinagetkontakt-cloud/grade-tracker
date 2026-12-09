@@ -68,7 +68,7 @@ interface ParsedSubjectImport {
 }
 
 const EPS = 1e-9;
-const GEMINI_MODELS = ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-4-neon'];
+const GEMINI_MODELS = ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.8-flash-lite'];
 
 // --- Автосоздание таблиц D1 при первом обращении ---
 let schemaReady = false;
