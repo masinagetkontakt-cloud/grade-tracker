@@ -1,0 +1,20 @@
+name = "grade-tracker-bot"
+main = "src/index.ts"
+compatibility_date = "2025-02-14"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*", "/webhook"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "grade-tracker-db"
+database_id = "4a79f442-be26-44a5-8ad8-f5871ca49d52"
+
+[triggers]
+crons = ["30 2 * * *", "0 13 * * *"]
+
+[vars]
+DEFAULT_TIMEZONE = "Asia/Yekaterinburg"
